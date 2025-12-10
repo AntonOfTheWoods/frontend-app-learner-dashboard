@@ -15,20 +15,62 @@
 frontend-app-learner-dashboard
 ==============================
 
+********
+Purpose
+********
+
 The Learner Home app is a microfrontend (MFE) course listing experience for the Open edX Learning Management System
 (LMS).  This experience was designed to provide a clean and functional interface to allow learners to view all of their
 open enrollments, as well as take relevant actions on those enrollments.  It also serves as host to a number of exposed
 "widget" containers to provide upsell and discovery widgets as sidebar/footer components.
 
-Quickstart
-----------
+***************
+Getting Started
+***************
 
-To start the MFE and enable the feature in LMS:
+Prerequisites
+=============
 
-1. Start the MFE with ``npm run start``. Take a note of the path/port (defaults to ``http://localhost:1996``).
+`Tutor`_ is currently recommended as a development environment for your
+new MFE. Please refer
+to the `relevant tutor-mfe documentation`_ to get started using it.
 
-From there, simply load the configured address/port.  You should be prompted to log into your LMS if you are not
-already, and then redirected to your home page.
+.. _Tutor: https://github.com/overhangio/tutor
+
+.. _relevant tutor-mfe documentation: https://github.com/overhangio/tutor-mfe?tab=readme-ov-file#mfe-development
+
+Cloning and Startup
+===================
+
+.. code-block::
+
+  1. Clone your new repo:
+
+    ``git clone https://github.com/openedx/frontend-app-learner-dashboard.git``
+
+  2. Use the version of Node specified in the ``.nvmrc`` file.
+
+    The current version of the micro-frontend build scripts supports the version of Node found in ``.nvmrc``.
+    Using other major versions of node *may* work, but this is unsupported.  For
+    convenience, this repository includes an .nvmrc file to help in setting the
+    correct node version via `nvm <https://github.com/nvm-sh/nvm>`_.
+
+  3. Install npm dependencies:
+
+    ``cd frontend-app-learner-dashboard && npm ci``
+
+  4. Start the dev server:
+
+    ``npm start``
+
+    Or for local development with custom configuration:
+
+    ``npm run dev``
+
+    Take a note of the path/port (defaults to ``http://localhost:1996``).
+
+    From there, simply load the configured address/port.  You should be prompted to log into your LMS if you are not
+    already, and then redirected to your home page.
 
 Plugins
 -------
